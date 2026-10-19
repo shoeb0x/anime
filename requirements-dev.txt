@@ -1,0 +1,11 @@
+-r requirements.txt
+
+# get_data.py and build_recs.py
+requests>=2.31,<3
+scipy>=1.13,<1.14
+scikit-learn>=1.5,<1.6
+
+# notebooks
+seaborn>=0.13,<0.14
+matplotlib>=3.8,<3.10
+jupyter
