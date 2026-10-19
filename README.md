@@ -1,25 +1,38 @@
-# Project: The Anime Scout:
-## An anime recommendation engine.
+# The Anime Scout
 
-### Ever finished an anime and thought to yourself - "I want to watch that exact anime again, except with different characters and a different story."?
+An anime recommendation engine: tell it an anime you love and it finds others you're likely to enjoy.
 
-Well, I have! Which is why, I have used collaborative filtering to come up with an anime recommendation engine. I then deployed the project via Streamlit so that I can share my findings with all of you too. The live domain for this website can be found [here](https://share.streamlit.io/statxsphere/anime/explore.py) and due to computational limitations, the full "AniMap" can be found [here](https://nbviewer.jupyter.org/github/statxsphere/anime/blob/master/AniMap.ipynb). I hope you have fun and find the anime of your dreams!
+Ever finished an anime and thought to yourself - "I want to watch that exact anime again, except with different characters and a different story."? Well, I have! So I built this.
 
-### Objectives
+**Live app:** https://statxsphere-anime-explore-8o50xg.streamlit.app/
 
-* To learn the principles behind recommendation engines.
-* To explore the data and find inferential insights.
-* To help people find the right anime for them.
+## What's in here
 
-### Data
+* **EDA** - [Anime Recommendation System.ipynb](Anime%20Recommendation%20System.ipynb) cleans the MyAnimeList data and looks at how ratings, popularity, episode counts, mediums and genres relate to each other.
+* **AniMap** - an interactive treemap of anime, split by medium, then genre, then title. Box size is popularity (members) and colour is rating. The app shows the best rated ones with sidebar filters, and the full map is in [AniMap.ipynb](https://nbviewer.jupyter.org/github/statxsphere/anime/blob/master/AniMap.ipynb).
+* **Anime Scout** - item-based collaborative filtering. I built a user x anime rating matrix, normalised each user's ratings, and used cosine similarity between anime to find the closest matches. The working is in [Recommendations Using Collaborative Filtering.ipynb](Recommendations%20Using%20Collaborative%20Filtering.ipynb).
 
-The data has been sourced from [Kaggle](https://www.kaggle.com/azathoth42/myanimelist) which was further scraped from the popular website [MyAnimeList](myanimelist.com). A huge shout-out/thank you to both these entities!
+The app itself is `explore.py`.
 
+## Running it locally
 
-### Areas of Improvement
+```
+pip install -r requirements.txt
+streamlit run explore.py
+```
 
-1. Dataset - instead of using a readily available, and more importantly, static dataset, the next step towards improvement is to scrape a more real-time dataset from MAL using their readily available scraper.
-2. Modelling - Instead of using just collaborative filtering, finding ways to imbibe elements from content based recommendations would also go a ways in improving the project.
-3. Deployment - while Streamlit has been phenomenal for me, to be able to host this project for free, due to the size of the data and computational requirements of the project, I feel it could really do with being deployed in a better manner.
+The similarity matrix is too big for the repo (about 500 MB), so the app downloads it the first time you scout an anime. That first search takes a little while.
+
+## Data
+
+The data is from [Kaggle](https://www.kaggle.com/azathoth42/myanimelist), which was scraped from [MyAnimeList](https://myanimelist.net). A huge thank you to both!
+
+## What I'd improve
+
+1. Data - use a fresher dataset scraped from MAL instead of a static one.
+2. Modelling - mix in content based recommendations alongside collaborative filtering.
+3. Deployment - the data size makes the free hosting slow, it could do with a better setup.
+
+More of my projects are at [statxsphere.github.io](https://statxsphere.github.io/#projects).
 
 Dattebayo!
