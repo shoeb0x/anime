@@ -1,0 +1,449 @@
+{
+ "anime": 12037,
+ "ratings": 23741879,
+ "users": 275484,
+ "train_users": 220387,
+ "test_users": 27549,
+ "weights": [
+  0.2,
+  0.8,
+  0.15
+ ],
+ "content_weights": {
+  "synopsis": 0.3,
+  "tags": 0.3,
+  "genres": 0.3,
+  "studios": 0.1
+ },
+ "k": 30,
+ "eval": {
+  "3_picks": {
+   "popularity": {
+    "all": {
+     "hit_rate": 0.4579,
+     "recall": 0.152,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.4615,
+     "recall": 0.1599,
+     "users": 23048
+    }
+   },
+   "popularity_one_per_franchise": {
+    "all": {
+     "hit_rate": 0.4575,
+     "recall": 0.1516,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.4615,
+     "recall": 0.1598,
+     "users": 23048
+    }
+   },
+   "content": {
+    "all": {
+     "hit_rate": 0.3674,
+     "recall": 0.1248,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.0856,
+     "recall": 0.019,
+     "users": 23048
+    }
+   },
+   "old_collaborative": {
+    "all": {
+     "hit_rate": 0.4965,
+     "recall": 0.1776,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.3202,
+     "recall": 0.0886,
+     "users": 23048
+    }
+   },
+   "collaborative": {
+    "all": {
+     "hit_rate": 0.5913,
+     "recall": 0.2319,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.5032,
+     "recall": 0.1865,
+     "users": 23048
+    }
+   },
+   "hybrid": {
+    "all": {
+     "hit_rate": 0.5911,
+     "recall": 0.2311,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.5062,
+     "recall": 0.1874,
+     "users": 23048
+    }
+   },
+   "hybrid_one_per_franchise": {
+    "all": {
+     "hit_rate": 0.5468,
+     "recall": 0.1942,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.5012,
+     "recall": 0.1794,
+     "users": 23048
+    }
+   }
+  },
+  "all_liked": {
+   "popularity": {
+    "all": {
+     "hit_rate": 0.5294,
+     "recall": 0.1892,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.4617,
+     "recall": 0.1961,
+     "users": 21736
+    }
+   },
+   "popularity_one_per_franchise": {
+    "all": {
+     "hit_rate": 0.5422,
+     "recall": 0.1951,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.4759,
+     "recall": 0.2033,
+     "users": 21736
+    }
+   },
+   "content": {
+    "all": {
+     "hit_rate": 0.5131,
+     "recall": 0.1733,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.1169,
+     "recall": 0.0294,
+     "users": 21736
+    }
+   },
+   "old_collaborative": {
+    "all": {
+     "hit_rate": 0.6806,
+     "recall": 0.2716,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.3694,
+     "recall": 0.1263,
+     "users": 21736
+    }
+   },
+   "collaborative": {
+    "all": {
+     "hit_rate": 0.7537,
+     "recall": 0.347,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.5895,
+     "recall": 0.2613,
+     "users": 21736
+    }
+   },
+   "hybrid": {
+    "all": {
+     "hit_rate": 0.7622,
+     "recall": 0.3552,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.602,
+     "recall": 0.2678,
+     "users": 21736
+    }
+   },
+   "hybrid_one_per_franchise": {
+    "all": {
+     "hit_rate": 0.7603,
+     "recall": 0.3365,
+     "users": 24806
+    },
+    "new": {
+     "hit_rate": 0.6186,
+     "recall": 0.2756,
+     "users": 21736
+    }
+   }
+  }
+ },
+ "validation_grid": [
+  [
+   0.5471,
+   [
+    0.05,
+    0.95,
+    0.15
+   ]
+  ],
+  [
+   0.5493,
+   [
+    0.05,
+    0.95,
+    0.3
+   ]
+  ],
+  [
+   0.5517,
+   [
+    0.05,
+    0.95,
+    0.5
+   ]
+  ],
+  [
+   0.5527,
+   [
+    0.05,
+    0.95,
+    0.8
+   ]
+  ],
+  [
+   0.5477,
+   [
+    0.1,
+    0.9,
+    0.15
+   ]
+  ],
+  [
+   0.5495,
+   [
+    0.1,
+    0.9,
+    0.3
+   ]
+  ],
+  [
+   0.5523,
+   [
+    0.1,
+    0.9,
+    0.5
+   ]
+  ],
+  [
+   0.5542,
+   [
+    0.1,
+    0.9,
+    0.8
+   ]
+  ],
+  [
+   0.5447,
+   [
+    0.2,
+    0.8,
+    0.15
+   ]
+  ],
+  [
+   0.5471,
+   [
+    0.2,
+    0.8,
+    0.3
+   ]
+  ],
+  [
+   0.5516,
+   [
+    0.2,
+    0.8,
+    0.5
+   ]
+  ],
+  [
+   0.5537,
+   [
+    0.2,
+    0.8,
+    0.8
+   ]
+  ],
+  [
+   0.5347,
+   [
+    0.3,
+    0.7,
+    0.15
+   ]
+  ],
+  [
+   0.539,
+   [
+    0.3,
+    0.7,
+    0.3
+   ]
+  ],
+  [
+   0.5418,
+   [
+    0.3,
+    0.7,
+    0.5
+   ]
+  ],
+  [
+   0.5457,
+   [
+    0.3,
+    0.7,
+    0.8
+   ]
+  ]
+ ],
+ "genre_overlap": {
+  "neighbours": 0.484,
+  "random": 0.146
+ },
+ "examples": {
+  "Cowboy Bebop": [
+   "Cowboy Bebop: Tengoku no Tobira",
+   "Samurai Champloo",
+   "Tengen Toppa Gurren Lagann",
+   "Shinseiki Evangelion",
+   "Code Geass: Hangyaku no Lelouch",
+   "Koukaku Kidoutai",
+   "Code Geass: Hangyaku no Lelouch R2",
+   "Trigun",
+   "FLCL",
+   "Akira"
+  ],
+  "Steins;Gate": [
+   "Steins;Gate 0",
+   "Steins;Gate Movie: Fuka Ryouiki no D\u00e9j\u00e0 vu",
+   "Steins;Gate: Oukoubakko no Poriomania",
+   "Code Geass: Hangyaku no Lelouch",
+   "Code Geass: Hangyaku no Lelouch R2",
+   "Fullmetal Alchemist: Brotherhood",
+   "Re:Zero kara Hajimeru Isekai Seikatsu",
+   "Mahou Shoujo Madoka\u2605Magica",
+   "Psycho-Pass",
+   "Death Note"
+  ],
+  "K-On!": [
+   "K-On!!",
+   "K-On! Movie",
+   "K-On!: Live House!",
+   "K-On!!: Keikaku!",
+   "Lucky\u2606Star",
+   "Chuunibyou demo Koi ga Shitai!",
+   "Suzumiya Haruhi no Yuuutsu",
+   "Clannad",
+   "Hyouka",
+   "Nichijou"
+  ],
+  "Mushishi": [
+   "Mushishi Zoku Shou",
+   "Mushishi Zoku Shou 2nd Season",
+   "Mushishi: Hihamukage",
+   "Mushishi Zoku Shou: Suzu no Shizuku",
+   "Mushishi Zoku Shou: Odoro no Michi",
+   "Baccano!",
+   "Natsume Yuujinchou",
+   "Zoku Natsume Yuujinchou",
+   "Samurai Champloo",
+   "Ookami to Koushinryou"
+  ],
+  "Sousou no Frieren": [
+   "Kusuriya no Hitorigoto",
+   "[Oshi no Ko]",
+   "Dandadan",
+   "Dungeon Meshi",
+   "Mushoku Tensei II: Isekai Ittara Honki Dasu",
+   "Chainsaw Man",
+   "Mushoku Tensei: Isekai Ittara Honki Dasu Part 2",
+   "Jujutsu Kaisen 2nd Season",
+   "Mushoku Tensei II: Isekai Ittara Honki Dasu Part 2",
+   "Bocchi the Rock!"
+  ],
+  "Death Note": [
+   "Shingeki no Kyojin",
+   "Fullmetal Alchemist: Brotherhood",
+   "Shingeki no Kyojin Season 2",
+   "Hunter x Hunter (2011)",
+   "Steins;Gate",
+   "One Punch Man",
+   "Code Geass: Hangyaku no Lelouch",
+   "Yakusoku no Neverland",
+   "Shingeki no Kyojin Season 3",
+   "Shingeki no Kyojin Season 3 Part 2"
+  ],
+  "Kimi no Na wa.": [
+   "Koe no Katachi",
+   "Tenki no Ko",
+   "Shingeki no Kyojin",
+   "Kimetsu no Yaiba",
+   "Shingeki no Kyojin Season 2",
+   "Shigatsu wa Kimi no Uso",
+   "Violet Evergarden",
+   "One Punch Man",
+   "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+   "Shingeki no Kyojin Season 3"
+  ],
+  "Haikyuu!!": [
+   "Haikyuu!! Second Season",
+   "Haikyuu!! Karasuno Koukou vs. Shiratorizawa Gakuen Koukou",
+   "Haikyuu!! To the Top",
+   "Haikyuu!! To the Top Part 2",
+   "Haikyuu!! Riku vs. Kuu",
+   "Kuroko no Basket",
+   "Boku no Hero Academia 2nd Season",
+   "Kuroko no Basket 2nd Season",
+   "Boku no Hero Academia",
+   "Kuroko no Basket 3rd Season"
+  ],
+  "Made in Abyss": [
+   "Made in Abyss Movie 3: Fukaki Tamashii no Reimei",
+   "Made in Abyss: Retsujitsu no Ougonkyou",
+   "Vinland Saga",
+   "Re:Zero kara Hajimeru Isekai Seikatsu",
+   "Steins;Gate",
+   "Kiseijuu: Sei no Kakuritsu",
+   "Mob Psycho 100",
+   "Kono Subarashii Sekai ni Shukufuku wo!",
+   "Violet Evergarden",
+   "Fullmetal Alchemist: Brotherhood"
+  ],
+  "Shirobako": [
+   "Hibike! Euphonium",
+   "Shirobako Movie",
+   "New Game!",
+   "Gekkan Shoujo Nozaki-kun",
+   "Hibike! Euphonium 2",
+   "New Game!!",
+   "Hanasaku Iroha",
+   "Sora yori mo Tooi Basho",
+   "Sakura Quest",
+   "Non Non Biyori"
+  ]
+ }
+}
