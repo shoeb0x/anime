@@ -4,7 +4,7 @@ An anime recommendation engine: tell it a few anime you love and it finds others
 
 Ever finished an anime and thought to yourself - "I want to watch that exact anime again, except with different characters and a different story."? Well, I have! So I built this.
 
-**Site:** https://statxsphere.github.io/anime/
+**Site:** https://shoeb0x.github.io/anime/
 
 **Old Streamlit app:** https://statxsphere-anime-explore-8o50xg.streamlit.app/
 
@@ -131,6 +131,6 @@ python build_recs.py
 2. Modelling - try a small sentence-embedding model on the synopses instead of TF-IDF.
 3. Users - let people import their MAL list instead of picking anime by hand.
 
-More of my projects are at [statxsphere.github.io](https://statxsphere.github.io/#projects).
+More of my projects are at [shoeb0x.github.io](https://shoeb0x.github.io/#projects).
 
 Dattebayo!

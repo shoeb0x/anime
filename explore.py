@@ -50,7 +50,7 @@ filtered = set_filter(anime, ratings, episodes1, years)
 st.title("So, what anime should you watch?")
 st.write('''I've come up with two complementary methods to help you plan your anime journey out.
 
-The newer, faster version of this lives at [statxsphere.github.io/anime](https://statxsphere.github.io/anime/), with a Scout that takes several anime at once.
+The newer, faster version of this lives at [shoeb0x.github.io/anime](https://shoeb0x.github.io/anime/), with a Scout that takes several anime at once.
 ''')
 st.write('''### Method 1: Interactive AniMap.
 
